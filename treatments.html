@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Treatments | HopePath</title>
+  <meta name="description" content="An overview of common cancer treatments." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="disclaimer-bar">School project: for educational purposes only. This is not medical advice.</div>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="logo-icon">🎗️</span> HopePath</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Cancer</a></li>
+        <li><a href="treatments.html">Treatments</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Cancer Treatments</h1>
+        <p>How each treatment works, when it's used, and common side effects.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="treatment" id="surgery">
+          <div class="card-icon">🔬</div>
+          <div>
+            <h3>Surgery</h3>
+            <p>Surgeons remove the tumor along with a small margin of healthy tissue around it. Surgery can also be used to diagnose cancer (biopsy), find out how far it has spread (staging), or relieve symptoms.</p>
+            <p><strong>Common side effects:</strong> pain, tiredness, risk of infection, and longer recovery time.</p>
+            <div class="pill-row"><span class="pill">Solid tumors</span><span class="pill">Early stage</span><span class="pill">Local treatment</span></div>
+          </div>
+        </div>
+
+        <div class="treatment" id="chemotherapy">
+          <div class="card-icon">💊</div>
+          <div>
+            <h3>Chemotherapy</h3>
+            <p>Chemo uses drugs that kill rapidly dividing cells. Because it travels through the bloodstream, it can reach cancer cells almost anywhere in the body. It is often given in cycles with rest periods in between.</p>
+            <p><strong>Common side effects:</strong> hair loss, nausea, fatigue, and a higher chance of infection.</p>
+            <div class="pill-row"><span class="pill">Whole-body</span><span class="pill">Pills or IV</span><span class="pill">Given in cycles</span></div>
+          </div>
+        </div>
+
+        <div class="treatment" id="radiation">
+          <div class="card-icon">☢️</div>
+          <div>
+            <h3>Radiation Therapy</h3>
+            <p>Radiation uses focused, high-energy beams (like X-rays or protons) to damage the DNA of cancer cells. It can be delivered from a machine outside the body or from a radioactive source placed inside the body.</p>
+            <p><strong>Common side effects:</strong> skin irritation, tiredness, and effects on the area being treated.</p>
+            <div class="pill-row"><span class="pill">Local treatment</span><span class="pill">External or internal</span><span class="pill">Painless during treatment</span></div>
+          </div>
+        </div>
+
+        <div class="treatment" id="immunotherapy">
+          <div class="card-icon">🛡️</div>
+          <div>
+            <h3>Immunotherapy</h3>
+            <p>Immunotherapy boosts or trains the immune system to fight cancer. Examples include checkpoint inhibitors, which "take the brakes off" immune cells, and CAR T-cell therapy, where a patient's own T cells are modified to target cancer.</p>
+            <p><strong>Common side effects:</strong> flu-like symptoms, skin rash, and inflammation of organs.</p>
+            <div class="pill-row"><span class="pill">Uses the immune system</span><span class="pill">Newer treatment</span><span class="pill">CAR T-cell</span></div>
+          </div>
+        </div>
+
+        <div class="treatment" id="targeted">
+          <div class="card-icon">🎯</div>
+          <div>
+            <h3>Targeted Therapy</h3>
+            <p>These drugs focus on specific changes in cancer cells, like a mutated gene or an overactive protein. Doctors often test the tumor first to see whether a targeted drug is likely to work.</p>
+            <p><strong>Common side effects:</strong> diarrhea, liver problems, skin changes, and high blood pressure.</p>
+            <div class="pill-row"><span class="pill">Precision medicine</span><span class="pill">Requires tumor testing</span></div>
+          </div>
+        </div>
+
+        <div class="treatment" id="hormone">
+          <div class="card-icon">⚖️</div>
+          <div>
+            <h3>Hormone Therapy</h3>
+            <p>Some cancers, like many breast and prostate cancers, need hormones to grow. Hormone therapy blocks the body's ability to make these hormones or stops them from acting on cancer cells.</p>
+            <p><strong>Common side effects:</strong> hot flashes, fatigue, and changes in bone density.</p>
+            <div class="pill-row"><span class="pill">Breast cancer</span><span class="pill">Prostate cancer</span></div>
+          </div>
+        </div>
+
+        <div class="treatment" id="stem-cell">
+          <div class="card-icon">🧬</div>
+          <div>
+            <h3>Stem Cell Transplant</h3>
+            <p>Also called a bone marrow transplant, this procedure restores blood-forming stem cells after very high doses of chemotherapy or radiation. The stem cells can come from the patient or from a donor.</p>
+            <p><strong>Common side effects:</strong> infection risk, bleeding, and graft-versus-host disease (with donor cells).</p>
+            <div class="pill-row"><span class="pill">Leukemia</span><span class="pill">Lymphoma</span><span class="pill">Myeloma</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <div class="section-title">
+          <h2>Comparing Local vs. Systemic Treatment</h2>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>📍 Local Treatments</h3>
+            <p>Treat one specific area of the body.</p>
+            <ul><li>Surgery</li><li>Radiation therapy</li></ul>
+          </div>
+          <div class="card">
+            <h3>🌐 Systemic Treatments</h3>
+            <p>Travel through the whole body.</p>
+            <ul><li>Chemotherapy</li><li>Immunotherapy</li><li>Targeted &amp; hormone therapy</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>HopePath</h4>
+          <p>A student-made website about cancer treatment, created for [Class Name] at [School Name], 2026.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Cancer</a></li>
+            <li><a href="treatments.html">Treatments</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Trusted Sources</h4>
+          <ul>
+            <li><a href="https://www.cancer.gov" target="_blank" rel="noopener">National Cancer Institute</a></li>
+            <li><a href="https://www.cancer.org" target="_blank" rel="noopener">American Cancer Society</a></li>
+            <li><a href="https://www.who.int/health-topics/cancer" target="_blank" rel="noopener">World Health Organization</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© <span id="year"></span> [Your Names]. For educational use only. Always consult a medical professional.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

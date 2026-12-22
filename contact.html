@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | HopePath</title>
+  <meta name="description" content="Contact the HopePath school project team." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="disclaimer-bar">School project: for educational purposes only. This is not medical advice.</div>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="logo-icon">🎗️</span> HopePath</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Cancer</a></li>
+        <li><a href="treatments.html">Treatments</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Our Team</h1>
+        <p>Questions or feedback about our project? We'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid grid-2">
+        <div class="card">
+          <h3>Send a Message</h3>
+          <p style="margin-bottom:16px">This form is a demo and does not send anything.</p>
+          <form class="form" id="contact-form">
+            <label>Name
+              <input type="text" name="name" required />
+            </label>
+            <label>Email
+              <input type="email" name="email" required />
+            </label>
+            <label>Topic
+              <select name="topic">
+                <option>General question</option>
+                <option>Feedback on the site</option>
+                <option>Research sources</option>
+              </select>
+            </label>
+            <label>Message
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <div class="form-msg" id="form-msg">Thanks! Your message was "sent" (demo only).</div>
+          </form>
+        </div>
+
+        <div>
+          <div class="card" style="margin-bottom:24px">
+            <h3>👥 Our Team</h3>
+            <ul>
+              <li>[Student Name]: Research</li>
+              <li>[Student Name]: Design</li>
+              <li>[Student Name]: Writing</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>📚 Need Real Help?</h3>
+            <p>If you or someone you know is affected by cancer, please reach out to a doctor or one of these organizations:</p>
+            <ul>
+              <li><a href="https://www.cancer.org" target="_blank" rel="noopener">American Cancer Society</a></li>
+              <li><a href="https://www.cancer.gov" target="_blank" rel="noopener">National Cancer Institute</a></li>
+              <li><a href="https://www.cancercare.org" target="_blank" rel="noopener">CancerCare</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>HopePath</h4>
+          <p>A student-made website about cancer treatment, created for [Class Name] at [School Name], 2026.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Cancer</a></li>
+            <li><a href="treatments.html">Treatments</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Trusted Sources</h4>
+          <ul>
+            <li><a href="https://www.cancer.gov" target="_blank" rel="noopener">National Cancer Institute</a></li>
+            <li><a href="https://www.cancer.org" target="_blank" rel="noopener">American Cancer Society</a></li>
+            <li><a href="https://www.who.int/health-topics/cancer" target="_blank" rel="noopener">World Health Organization</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© <span id="year"></span> [Your Names]. For educational use only. Always consult a medical professional.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
