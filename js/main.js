@@ -17,14 +17,3 @@ document.querySelectorAll(".nav-links a").forEach((a) => {
 // Footer year
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
-
-// Contact form (demo only: nothing is actually sent)
-const form = document.getElementById("contact-form");
-if (form) {
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const msg = document.getElementById("form-msg");
-    msg.style.display = "block";
-    form.reset();
-  });
-}
